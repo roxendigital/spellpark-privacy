@@ -1,3 +1,3 @@
-# lettermoth-privacy
+# spellpark-privacy
 
-Part of Lettermoth by Roxen Digital Inc. Served with GitHub Pages.
+Part of Spellpark by Roxen Digital Inc. Served with GitHub Pages.
