@@ -10,11 +10,12 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-@font-face { font-family: "Atkinson"; src: url(fonts/Atkinson-400.ttf) format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Atkinson"; src: url(fonts/Atkinson-700.ttf) format("truetype"); font-weight: 700; font-display: swap; }
 :root { --accent: #4b3fd6; --ink: #1b1d3a; --muted: #3d4166; --tint: #f1efff; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: "Atkinson", system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.7; font-size: 1.125rem; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url(fonts/PlusJakartaSans-600.ttf) format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url(fonts/PlusJakartaSans-700.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url(fonts/PlusJakartaSans-800.ttf) format("truetype"); font-weight: 800; font-display: swap; }
+body { margin: 0; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-weight: 600; word-spacing: 0.03em; color: var(--ink); background: #fff; line-height: 1.7; font-size: 1.125rem; }
 a { color: var(--accent); }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 header { background: var(--tint); border-bottom: 1px solid #dcd8ff; }
@@ -23,7 +24,7 @@ header .wrap { display: flex; align-items: center; justify-content: space-betwee
 .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.25rem; }
 .brand img { border-radius: 10px; }
 .back { font-weight: 700; text-decoration: none; }
-h1 { font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; margin: 48px 0 8px; }
+h1 { font-weight: 800; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; margin: 48px 0 8px; }
 h2 { font-size: 1.5rem; margin: 40px 0 8px; letter-spacing: -0.01em; }
 p, li { color: var(--muted); max-width: 62ch; }
 ul { padding-left: 1.25rem; }
